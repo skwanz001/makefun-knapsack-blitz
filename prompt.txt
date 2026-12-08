@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: 0/1 Knapsack Blitz: Fastest Solver Wins (u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313) — one exact Python 3.13 solver, stdlib only, reads /input/<id>.in, writes /output/<id>.out, picks per case the cheapest exact method (capacity DP / value DP / meet-in-the-middle) with an all-fit shortcut.
